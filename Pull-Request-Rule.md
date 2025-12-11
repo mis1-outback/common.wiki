@@ -15,6 +15,8 @@
 
 ### 4. Pull Request 생성
 
+### 5. 해당 Backlog를 In Progress로 옮기기
+
 ## 작성법
 
 ### 1. "Able to merge" 문구를 확인한다.
