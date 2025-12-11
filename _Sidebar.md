@@ -1,23 +1,50 @@
-### 📘 Overview
-- [0. Overview](../../wiki/0.-Overview)
+<details open>
+  <summary>📘 Overview</summary>
 
-### 🧱 Architecture
-- [1. Architecture](../../wiki/1.-Architecture)
+  - [[0. Overview]]
+</details>
 
-### 🧩 Service Contract
-- [2. Service-Contract-(API-명세)](../../wiki/2.-Service-Contract-(API-명세))
+<details>
+  <summary>🧱 Architecture</summary>
 
-### 🗃️ Data Model
-- [3. Data-Model-(ERD)](../../wiki/3.-Data-Model-(ERD))
+  - [[1. Architecture]]
+</details>
 
-### 📦 Infra & Deployment
-- [4. Infra-&-Deployment](../../wiki/4.-Infra-&-Deployment)
+<details>
+  <summary>🧩 Service Contract</summary>
 
-### 🧰 개발 규칙
-- [5. 개발-규칙-(Branch-Commit-PR-Issue)](../../wiki/5.-개발-규칙-(Branch-Commit-PR-Issue))
+  - [[2. Service Contract (API 명세)]]
+</details>
 
-### 🚀 Onboarding
-- [6. Onboarding-Guide-(개발-환경-세팅)](../../wiki/6.-Onboarding-Guide-(개발-환경-세팅))
+<details>
+  <summary>🗃️ Data Model</summary>
 
-### 📝 Meeting Notes
-- [2025-12-11](../../wiki/2025-01-첫번째-회의)
+  - [[3. Data Model (ERD)]]
+</details>
+
+<details>
+  <summary>📦 Infra & Deployment</summary>
+
+  - [[4. Infra & Deployment]]
+</details>
+
+<details>
+  <summary>🧰 개발 규칙</summary>
+
+  - [[Pull Request Rule]]
+</details>
+
+<details>
+  <summary>🚀 Onboarding Guide</summary>
+
+  - [[6. Onboarding Guide (개발 환경 세팅)]]
+</details>
+
+---
+
+<details open>
+  <summary>📝 Meeting Notes</summary>
+
+  - [[공통 커뮤니케이션 규칙 정리]]
+  - [[앞으로의 일정]]
+</details>
