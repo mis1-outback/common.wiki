@@ -31,14 +31,6 @@
 ### 4. Assignees 지정
 - 본인 지정(assign yourself 문구 클릭)
 
-### 5. Lables 지정
-- 해당 PR에 알맞는 lable들을 적절하게 지정
-  > 버그 수정의 경우 "bug"  
-  > 새로운 기능을 추가한 경우 "enhancement" 등등
-
-### 6. Projects 지정
-- 해당 Repository에 있는 프로젝트를 선택
-
 ## 수정법
 
 ### 1. Pull Request를 생성한 후, 커밋 수정이 필요한 경우에는, Local에서 커밋 생성 후 다시 push
