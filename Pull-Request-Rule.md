@@ -19,6 +19,7 @@
 
 ### 6. Pull Request 생성
 
+
 ## 작성법
 
 ### 1. "Able to merge" 문구를 확인한다.
@@ -34,6 +35,7 @@
 
 ### 4. Assignees 지정
 - 본인 지정(assign yourself 문구 클릭)
+
 
 ## 수정법
 
