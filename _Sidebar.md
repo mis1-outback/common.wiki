@@ -2,6 +2,7 @@
   <summary>🧰 개발 규칙</summary>
 
   - [[Pull Request Rule]]
+  - [[Git Commit Message Convention]]
 </details>
 
 ---
