@@ -11,11 +11,13 @@
   > "fix/login"
 - 위 방법으로 브랜치를 생성한 후, push 하게되면 PR이 자동으로 Issue와 연동됨
 
-### 3. 생성된 branch를 Local에 내려받아 코드 작성 후 push
+### 3. 생성된 branch를 Local에 Pull
 
-### 4. Pull Request 생성
+### 4. 해당 Backlog를 In Progress로 옮기기
 
-### 5. 해당 Backlog를 In Progress로 옮기기
+### 5. 코드 작성 후 push
+
+### 6. Pull Request 생성
 
 ## 작성법
 
