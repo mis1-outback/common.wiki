@@ -45,6 +45,6 @@
 <details open>
   <summary>📝 Meeting Notes</summary>
 
-  - [[공통 커뮤니케이션 규칙 정리]]
+  - [[[회의록] 251211]
   - [[앞으로의 일정]]
 </details>
