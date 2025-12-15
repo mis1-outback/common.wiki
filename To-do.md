@@ -1,0 +1,7 @@
+- Template Repository 생성
+  - [ ] Issue 템플릿
+  - [ ] Pull Request 템플릿
+  - [ ] Commit Convention
+  - [ ] Pull Request 작성 가이드
+  - [ ] .gitignore
+  - [ ] Issue 작성 가이드
