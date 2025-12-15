@@ -5,3 +5,4 @@
   - [ ] Pull Request 작성 가이드
   - [ ] .gitignore
   - [ ] Issue 작성 가이드
+  - [ ] Branch 전략 가이드
