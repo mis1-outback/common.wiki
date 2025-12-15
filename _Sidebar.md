@@ -45,6 +45,6 @@
 <details open>
   <summary>📝 Meeting Notes</summary>
 
-  - [[[회의록] 251211]]
+  - [[회의록] 251211]()
   - [[앞으로의 일정]]
 </details>
