@@ -1,6 +1,6 @@
 - Template Repository 생성
   - [x] Issue 템플릿
-  - [ ] Pull Request 템플릿
+  - [x] Pull Request 템플릿
   - [ ] Commit Convention
   - [ ] Pull Request 작성 가이드
   - [ ] .gitignore
