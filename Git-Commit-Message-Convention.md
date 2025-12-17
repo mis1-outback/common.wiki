@@ -1,6 +1,6 @@
 # Git Commit Message Convention
 
-## 1. 기본 구조 (Format)
+## 1. 기본 구조
 
 ```
 [type]: [subject]
@@ -12,7 +12,7 @@
 
 - `body`, `footer`는 선택 사항
 
-## 2. 예시 (Examples)
+## 2. 예시
 
 feat: add JWT authentication
 
