@@ -9,7 +9,6 @@
 <details open>
   <summary>🧰 개발 규칙</summary>
 
-  - [[Bug Report Guide]]
   - [[Pull Request Rule]]
   - [[Git Commit Message Convention]]
   - [[Git Branch Workflow]]
