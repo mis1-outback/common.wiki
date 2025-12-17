@@ -1,5 +1,3 @@
-# Git Branch Workflow
-
 ## 브랜치 구조
 
 - `release`: 배포 준비가 완료된 코드
