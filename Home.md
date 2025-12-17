@@ -3,6 +3,6 @@
   - [x] Pull Request 템플릿
   - [x] Commit Convention
   - [x] Pull Request 작성 가이드
-  - [ ] .gitignore
+  - [x] .gitignore
   - [ ] Issue 작성 가이드
   - [ ] Branch 전략 가이드
