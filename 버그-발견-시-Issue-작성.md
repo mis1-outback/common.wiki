@@ -12,7 +12,8 @@
 1. 해당 GitHub Repository 접속
 2. **Issues** 탭 클릭
 3. **New Issue** 선택
-4. 템플릿 양식에 맞추어 작성
+4. Bug Report 템플릿 선택
+5. 템플릿 양식에 맞추어 작성
 
 ## ⚠️ 유의사항
 - 단순 문의나 의견은 Issue가 아닌 Discord 채팅 채널을 이용해주세요.
