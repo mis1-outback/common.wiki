@@ -31,7 +31,7 @@
 - Description은 템플릿에 맞춰 작성
 
 ### 3. Reviwers 지정
-- chocolaggibbiddori로 지정
+- chocolaggibbiddori 혹은 Manager Team으로 지정
 
 ### 4. Assignees 지정
 - 본인 지정(assign yourself 문구 클릭)
