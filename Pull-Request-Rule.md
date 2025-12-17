@@ -22,15 +22,15 @@
 
 ## 작성법
 
-### 1. "Able to merge" 문구를 확인한다.
-- 충돌이 일어난 경우 로컬에서 해결한 다음 다시 push  
+### 1. "Able to merge" 문구 확인
+- 충돌이 일어난 경우 로컬에서 해결한 다음 다시 push
 - 충돌 해결은 **충돌 당사자와 반드시 협의**
 
-### 2. Title, Description을 간략히 작성한다.
+### 2. Title, Description 간략히 작성
 - Title은 해당 기능에 대해 간결하게 작성
 - Description은 템플릿에 맞춰 작성
 
-### 3. Reviwers 지정
+### 3. Reviewers 지정
 - chocolaggibbiddori 혹은 Manager Team으로 지정
 
 ### 4. Assignees 지정
@@ -40,7 +40,7 @@
 ## 수정법
 
 ### 1. Pull Request를 생성한 후, 커밋 수정이 필요한 경우에는, Local에서 커밋 생성 후 다시 push
-  > PR을 닫거나, 삭제할 필요가 없습니다.
+> PR을 닫거나, 삭제할 필요가 없습니다.
 
 ### 2. Comment를 잘 읽어보고 다음 동작을 수행
 - 수정할 부분은 수정
