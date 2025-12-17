@@ -1,5 +1,3 @@
-# Pull Request 규칙
-
 ## 생성법
 
 ### 1. 진행하고자 하는 Issue 클릭
