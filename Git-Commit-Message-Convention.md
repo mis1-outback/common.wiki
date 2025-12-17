@@ -1,5 +1,3 @@
-# Git Commit Message Convention
-
 ## 1. 기본 구조
 
 ```
