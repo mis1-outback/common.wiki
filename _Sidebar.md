@@ -11,6 +11,7 @@
 
   - [[Pull Request Rule]]
   - [[Git Commit Message Convention]]
+  - [[Bug Report Guide]]
 </details>
 
 ---
