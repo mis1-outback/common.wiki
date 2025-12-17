@@ -4,5 +4,5 @@
   - [x] Commit Convention
   - [x] Pull Request 작성 가이드
   - [x] .gitignore
-  - [ ] Issue 작성 가이드
+  - [x] Issue 작성 가이드
   - [ ] Branch 전략 가이드
