@@ -9,6 +9,7 @@
 <details open>
   <summary>🧰 개발 규칙</summary>
 
+  - [[Stack]]
   - [[Pull Request Rule]]
   - [[Git Commit Message Convention]]
   - [[Git Branch Workflow]]
