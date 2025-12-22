@@ -6,3 +6,5 @@
   - [x] .gitignore
   - [x] Issue 작성 가이드
   - [x] Branch 전략 가이드
+
+- [ ] 기술 스택 정의
