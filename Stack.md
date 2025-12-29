@@ -2,7 +2,7 @@
 
 - Spring Boot v3.5.9
 - JDK 17
-- ORM: Mybatis
+- DB 연동: Spring Data JPA, Mybatis
 
 ## Frontend
 - **No CSS**
