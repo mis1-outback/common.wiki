@@ -2,6 +2,7 @@
   <summary>📢 공지사항</summary>
 
   - [[버그 발견 시 Issue 작성]]
+  - [[2/2-2/4 발표 공지]]
 </details>
 
 ---
