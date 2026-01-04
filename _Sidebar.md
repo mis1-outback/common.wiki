@@ -15,6 +15,7 @@
   - [[Git Commit Message Convention]]
   - [[Git Branch Workflow]]
   - [[Cloud 서버 구축 프로세스 및 접속 방법]]
+  - [[Local DB 접속 방법]]
 </details>
 
 ---
