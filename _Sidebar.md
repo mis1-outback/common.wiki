@@ -14,6 +14,7 @@
   - [[Pull Request Rule]]
   - [[Git Commit Message Convention]]
   - [[Git Branch Workflow]]
+  - [[Cloud 서버 구축 프로세스 및 접속 방법]]
 </details>
 
 ---
@@ -24,5 +25,4 @@
   - [[25‐12‐11 공통 커뮤니케이션 룰 정하기]]
   - [[25‐12‐11 앞으로의 일정 정리]]
   - [[25‐12‐22 MSA 레포지토리 만들기]]
-
 </details>
