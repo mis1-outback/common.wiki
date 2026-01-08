@@ -8,6 +8,14 @@
 ---
 
 <details open>
+  <summary>✅ 기획</summary>
+
+  - [[회원가입& 로그인 기획]]
+</details>
+
+---
+
+<details open>
   <summary>🧰 개발 규칙</summary>
 
   - [[Stack]]
